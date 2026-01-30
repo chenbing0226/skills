@@ -1,0 +1,8 @@
+{
+  "id": "rapid-debug",
+  "name": "Rapid Debugging",
+  "description": "Short steps to narrow down a bug quickly",
+  "tags": ["debugging", "workflow"],
+  "version": "1.0.0",
+  "updated_at": "2026-01-29T12:00:00Z"
+}

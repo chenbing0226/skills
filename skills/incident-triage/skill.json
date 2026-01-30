@@ -1,0 +1,8 @@
+{
+  "id": "incident-triage",
+  "name": "Incident Triage",
+  "description": "Fast triage steps for production incidents",
+  "tags": ["operations", "debugging", "reliability"],
+  "version": "1.0.0",
+  "updated_at": "2026-01-30T00:00:00Z"
+}

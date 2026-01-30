@@ -1,0 +1,8 @@
+{
+  "id": "code-review-checklist",
+  "name": "Code Review Checklist",
+  "description": "Repeatable steps for reviewing code changes",
+  "tags": ["quality", "review", "safety"],
+  "version": "1.0.0",
+  "updated_at": "2026-01-30T00:00:00Z"
+}
