@@ -201,6 +201,11 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# Skill manager caches and exports
+.skill-cache/
+exports/
+skills/manifest.json
+
 # Marimo
 marimo/_static/
 marimo/_lsp/

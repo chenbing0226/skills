@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "output": {
+    "skills_dir": "skills",
+    "export_dir": "exports",
+    "cache_dir": ".skill-cache"
+  },
+  "resolve": {
+    "strategy": "source_priority"
+  },
+  "sources": [
+    {
+      "name": "local-source-a",
+      "type": "local",
+      "path": "examples/source-a",
+      "skills_dir": "skills",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "name": "local-source-b",
+      "type": "local",
+      "path": "examples/source-b",
+      "skills_dir": "skills",
+      "priority": 20,
+      "enabled": true
+    },
+    {
+      "name": "git-remote",
+      "type": "git",
+      "repo": "https://github.com/example/skills.git",
+      "ref": "main",
+      "skills_dir": "skills",
+      "priority": 30,
+      "enabled": false
+    },
+    {
+      "name": "http-archive",
+      "type": "http",
+      "url": "https://example.com/skills.zip",
+      "extract_subdir": "skills-repo",
+      "skills_dir": "skills",
+      "priority": 40,
+      "enabled": false
+    }
+  ],
+  "targets": [
+    {
+      "name": "cursor",
+      "type": "cursor",
+      "format": "cursor_rules",
+      "output_dir": ".cursor/rules",
+      "file_extension": ".mdc",
+      "include_metadata": true
+    },
+    {
+      "name": "vscode",
+      "type": "vscode",
+      "format": "plain_markdown",
+      "output_dir": ".vscode/ai-skills",
+      "file_extension": ".md",
+      "include_metadata": true
+    },
+    {
+      "name": "jetbrains",
+      "type": "jetbrains",
+      "format": "json",
+      "output_dir": ".idea/ai-skills",
+      "file_extension": ".json",
+      "include_metadata": true
+    }
+  ]
+}
