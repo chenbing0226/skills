@@ -1,0 +1,8 @@
+{
+  "id": "release-readiness",
+  "name": "Release Readiness",
+  "description": "Checklist before cutting a release",
+  "tags": ["release", "qa", "process"],
+  "version": "1.0.0",
+  "updated_at": "2026-01-28T16:00:00Z"
+}
