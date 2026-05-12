@@ -13,6 +13,7 @@ This directory contains **SKILL.md** files copied from upstream repositories for
 | `ci-cd-and-automation` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md) (examples: Node/npm/GitHub Actions) |
 | `code-review-and-quality` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md) |
 | `code-simplification` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md) |
+| `fireworks-tech-graph` | [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph/blob/main/SKILL.md) (technical diagrams: SVG + PNG) |
 
 ## Layout
 
